@@ -3,7 +3,7 @@ testSQL is an application that is an easy to deploy interactive tuition tool tha
 
 ## So why use it?
 * Open-source
-* Multiple installation options
+* Multiple installation options offers different functionality
 * Clear and usable interface
 * Ability to import any existing SQLite database
 * Dynamic questions - meaning the application will _never_ get stale
